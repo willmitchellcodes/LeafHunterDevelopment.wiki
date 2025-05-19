@@ -33,5 +33,19 @@ Future development idea: 🌍 Open API for researchers to access anonymized plan
 - **Kian Moloney** – All things related to Firebase & Location & Authentication
 - **Oskari Alaranta** – Camera functionality
 
+## 💎 Chosen features from the given options in the assignment
+
+- Basic features:
+    - Database integration
+    - Permission requests
+    - Images
+    - Localization
+- Advanced features:
+    - Camera functionality
+    - Authentication
+    - Cloud-based database (Firebase)
+    - External APIs (Pl@ntNet API)
+
+
 **Tampere University – Spring 2025**  
 Course: `#COMP.SE.221-2024-2025-1`
